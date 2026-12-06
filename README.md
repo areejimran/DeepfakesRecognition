@@ -9,7 +9,7 @@ identity, distances between them can signal whether a video is authentic.
 
 1. **Training:** ResNet-50 and Xception backbones are trained with ArcFace
    loss on WebFace42M. Loss, data, and training schedule are identical, so
-   only the backbone differs. Accuracy is evaluated on CPLFW (10-fold).
+   only the backbone differs. 
 2. **Embedding extraction:** a 512-d embedding is computed for every
    face-crop frame of each Celeb-DF and HiDF video (data the models never
    saw during training).
